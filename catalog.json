@@ -1,0 +1,9 @@
+[
+  {"id":"colorpang","name":"컬러팡","category":"보드게임","url":"https://ink-atlas-arena.rosygrove7.chatgpt.site/","art":"color","symbol":"◆"},
+  {"id":"math","name":"수학 챌린지","category":"학습","url":"practice.html?game=math","art":"math","symbol":"7 +"},
+  {"id":"english","name":"영어 배틀","category":"학습","url":"practice.html?game=english","art":"english","symbol":"ABC"},
+  {"id":"ttt","name":"삼목 대결","category":"보드게임","url":"practice.html?game=ttt","art":"board","symbol":"× ○"},
+  {"id":"omok","name":"오목","category":"보드게임","url":"practice.html?game=omok","art":"board","symbol":"● ○"},
+  {"id":"memory","name":"컬러 기억력","category":"보드게임","url":"practice.html?game=memory","art":"memory","symbol":"★ ◆"},
+  {"id":"treasure","name":"보물 추리","category":"학습","url":"practice.html?game=treasure","art":"treasure","symbol":"✦"}
+]
